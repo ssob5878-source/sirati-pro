@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#142720">
+<title>سيرتي برو | Sirati Pro — منشئ السيرة الذاتية الفوري مجاناً</title>
+<meta name="description" content="أنشئ سيرتك الذاتية العربية مجاناً، اختر قالباً احترافياً ولون هويتك، وعاينها واحفظها PDF مباشرة.">
+<meta property="og:title" content="سيرتي برو | منشئ السيرة الذاتية المجاني">
+<meta property="og:description" content="قالبان احترافيان، معاينة حية، وحفظ PDF مباشر دون تسجيل.">
+<meta property="og:type" content="website">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<header class="topbar no-print">
+ <div class="shell top-inner">
+  <a class="brand" href="#start" aria-label="سيرتي برو، الرئيسية"><svg viewBox="0 0 44 44" aria-hidden="true"><rect x="1" y="1" width="42" height="42" rx="12" fill="#1b3a30" stroke="#62927d"/><path d="M14 9h12l6 6v20H12V11a2 2 0 0 1 2-2Z" fill="none" stroke="#cce3d4" stroke-width="1.8"/><path d="M26 9v7h6M17 21h10M17 26h10M17 31h6" fill="none" stroke="#cce3d4" stroke-width="1.8" stroke-linecap="round"/><circle cx="32" cy="32" r="7" fill="#d4bd87"/><path d="m29 32 2 2 4-4" fill="none" stroke="#17372a" stroke-width="1.6" stroke-linecap="round"/></svg><span><strong>سيرتي <em>برو</em></strong><small lang="en" dir="ltr">SIRATI PRO</small></span></a>
+  <span class="free-badge"><i></i> مجاني بالكامل</span>
+ </div>
+</header>
+<main class="shell" id="start">
+ <section class="hero no-print">
+  <div class="hero-text"><p class="eyebrow"><span></span> مساحتك المهنية</p><h1>انطباع أول <em>يليق بك.</em></h1><p>أنشئ سيرتك الذاتية في دقائق، اختر هويتك، واطبعها بتنسيق احترافي. دون حساب أو اشتراك.</p><div class="hero-meta"><span>معاينة لحظية</span><span>قالبان جاهزان</span><span>PDF بحجم A4</span></div></div>
+  <div class="hero-art" aria-hidden="true">
+   <svg viewBox="0 0 330 180" fill="none"><rect x="26" y="28" width="128" height="146" rx="8" fill="#dbe5db" stroke="#8a9f8c" transform="rotate(-10 26 28)"/><path d="M50 51h75M50 60h43M50 81h75M50 89h63M50 110h75M50 118h47" stroke="#a2b5a2" stroke-width="3" stroke-linecap="round" transform="rotate(-10 26 28)"/><rect x="101" y="12" width="150" height="153" rx="8" fill="#fcfbf5" stroke="#b5c7b6"/><rect x="101" y="12" width="150" height="42" rx="8" fill="#254c3d"/><path d="M101 44h150v10H101z" fill="#254c3d"/><circle cx="123" cy="33" r="11" fill="#d8c694"/><path d="M144 27h87M144 36h56" stroke="#e4f0e5" stroke-width="4" stroke-linecap="round"/><path d="M114 66h124M114 76h96M114 98h124M114 108h87M114 120h110M114 139h124M114 150h72" stroke="#b6c5ba" stroke-width="3" stroke-linecap="round"/><path d="M114 90h44M114 131h52" stroke="#377457" stroke-width="4" stroke-linecap="round"/><rect x="220" y="106" width="83" height="44" rx="10" fill="#d9c18b"/><path d="m235 127 7 7 12-13" stroke="#254c3d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M264 120h25M264 130h20" stroke="#786b49" stroke-width="3" stroke-linecap="round"/><circle cx="287" cy="32" r="4" fill="#d9c18b"/><path d="M285 12v8M281 16h8M310 63v12M304 69h12" stroke="#a5c9b2" stroke-width="1.6" stroke-linecap="round"/></svg>
+  </div>
+ </section>
+ <section class="toolbar no-print" aria-label="أدوات السيرة الذاتية">
+  <div><strong>استوديو السيرة الذاتية</strong><small>ابدأ ببياناتك أو جرّب نموذجاً توضيحياً.</small></div>
+  <div class="actions"><button type="button" class="btn ghost" id="demo">جرّب نموذجاً</button><button type="button" class="btn ghost" id="clear">مسح البيانات</button><button type="button" class="btn primary" id="print"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 9V3h10v6M7 17H4V9h16v8h-3M7 14h10v7H7zM17 11h1" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg> حفظ / طباعة PDF</button></div>
+ </section>
+ <div class="mobile-tabs no-print" role="group" aria-label="التبديل بين التحرير والمعاينة"><button class="mobile-tab active" type="button" data-view="edit" aria-pressed="true">١. تعبئة البيانات</button><button class="mobile-tab" type="button" data-view="preview" aria-pressed="false">٢. معاينة السيرة</button></div>
+ <div class="workspace" id="workspace" data-view="edit">
+  <section class="editor no-print" aria-label="بيانات السيرة الذاتية">
+   <form id="cv-form" autocomplete="off" novalidate>
+    <div class="form-card">
+     <div class="section-heading"><span class="section-number">01</span><div><h2>البيانات الشخصية</h2><p>عرّف بنفسك باختصار.</p></div></div>
+     <div class="grid">
+      <label>الاسم الكامل <span>*</span><input id="name" name="name" maxlength="90" placeholder="مثال: سارة أحمد" required></label>
+      <label>المسمى الوظيفي<input id="job" name="job" maxlength="100" placeholder="مثال: أخصائية تسويق"></label>
+      <label class="full">النبذة المختصرة<textarea id="summary" name="summary" rows="3" maxlength="700" placeholder="اكتب ٢–٣ جمل عن خبرتك وأبرز نقاط قوتك."></textarea></label>
+     </div>
+    </div>
+    <div class="form-card">
+     <div class="section-heading"><span class="section-number">02</span><div><h2>بيانات التواصل</h2><p>أضف ما ترغب في إظهاره فقط.</p></div></div>
+     <div class="grid">
+      <label>البريد الإلكتروني<input type="email" name="email" maxlength="120" placeholder="name@example.com" dir="ltr" inputmode="email"></label>
+      <label>رقم الهاتف<input type="tel" name="phone" maxlength="40" placeholder="+966 5X XXX XXXX" dir="ltr"></label>
+      <label>المدينة والدولة<input name="location" maxlength="100" placeholder="الرياض، السعودية"></label>
+      <label>رابط مهني / ملف أعمال<input name="website" maxlength="160" placeholder="linkedin.com/in/..." dir="ltr"></label>
+     </div>
+    </div>
+    <div class="form-card">
+     <div class="section-heading"><span class="section-number">03</span><div><h2>الخبرات العملية</h2><p>ابدأ من أحدث خبرة.</p></div></div>
+     <div id="experience-list" class="entry-list"></div>
+     <button type="button" class="btn add" id="add-experience">+ إضافة خبرة</button>
+    </div>
+    <div class="form-card">
+     <div class="section-heading"><span class="section-number">04</span><div><h2>المؤهلات العلمية</h2><p>الدرجة والتخصص والجهة التعليمية.</p></div></div>
+     <div id="education-list" class="entry-list"></div>
+     <button type="button" class="btn add" id="add-education">+ إضافة مؤهل</button>
+    </div>
+    <div class="form-card">
+     <div class="section-heading"><span class="section-number">05</span><div><h2>المهارات</h2><p>افصل بين المهارات بفاصلة أو سطر جديد.</p></div></div>
+     <label>مهاراتك<textarea id="skills" name="skills" rows="3" maxlength="500" placeholder="إدارة المشاريع، تحليل البيانات، التواصل"></textarea></label>
+    </div>
+    <p class="privacy"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4 6v5c0 5 3 8 8 10 5-2 8-5 8-10V6zM9 12l2 2 4-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg> بياناتك لا تُرسل إلى خادم ولا تُخزّن تلقائياً. احفظ نسختك قبل مغادرة الصفحة.</p>
+   </form>
+  </section>
+  <section class="preview" id="preview" aria-label="معاينة السيرة الذاتية">
+   <div class="preview-controls no-print">
+    <div class="preview-header"><div><p class="eyebrow"><i></i> معاينة مباشرة</p><h2>سيرتك، بهويتك.</h2></div><span class="paper-size">A4 · 210 × 297 مم</span></div>
+    <div class="design-controls">
+     <fieldset class="templates"><legend>اختر القالب</legend><label><input type="radio" name="template" value="classic" checked><span class="template-option"><span class="mini-doc classical"><i></i><b></b><b></b><b></b></span><span>كلاسيكي رسمي</span></span></label><label><input type="radio" name="template" value="modern"><span class="template-option"><span class="mini-doc modern"><i></i><b></b><b></b><b></b></span><span>عصري حديث</span></span></label></fieldset>
+     <fieldset class="colors"><legend>لون الهوية</legend><label><input type="radio" name="color" value="#254c3d" checked><span style="--swatch:#254c3d" title="أخضر زمردي"><span class="sr-only">أخضر زمردي</span></span></label><label><input type="radio" name="color" value="#253c63"><span style="--swatch:#253c63" title="أزرق كحلي"><span class="sr-only">أزرق كحلي</span></span></label><label><input type="radio" name="color" value="#623d53"><span style="--swatch:#623d53" title="عنابي"><span class="sr-only">عنابي</span></span></label><label><input type="radio" name="color" value="#454b55"><span style="--swatch:#454b55" title="رمادي فحمي"><span class="sr-only">رمادي فحمي</span></span></label></fieldset>
+    </div>
+   </div>
+   <div class="preview-canvas">
+    <div id="paper-viewport" class="paper-viewport"><article id="resume" class="paper classic" aria-label="السيرة الذاتية"><div id="cv-content" class="cv-content"></div></article></div>
+   </div>
+   <div class="preview-status no-print"><span id="page-status" role="status">تحديث تلقائي أثناء الكتابة</span><button class="btn primary mobile-print" type="button" id="print-secondary">حفظ / طباعة PDF</button><p>من نافذة الطباعة اختر «حفظ بتنسيق PDF». عند زيادة المحتوى، ينتقل إلى صفحات A4 إضافية دون قصّه.</p></div>
+  </section>
+ </div>
+ <noscript><p class="notice no-print">فعّل JavaScript لتتمكن من عرض السيرة وطباعتها.</p></noscript>
+ <aside class="ad-area no-print" aria-label="مساحة إعلانية أسفل الصفحة"><div id="ad-slot-native"><span>مساحة إعلانية</span><small>موضع إعلان مخصص، خارج السيرة الذاتية</small></div></aside>
+</main>
+<footer class="footer no-print"><div class="shell foot"><div><strong>سيرتي برو | Sirati Pro</strong><p>خطوتك الأولى نحو فرصتك القادمة.</p></div><p>© 2026 Saeed pro. جميع الحقوق محفوظة. يُمنع النسخ أو إعادة البيع أو التوزيع دون إذن خطي.</p></div></footer>
+<template id="experience-template"><div class="entry"><div class="entry-top"><strong>خبرة عملية</strong><button type="button" class="remove" aria-label="حذف الخبرة">حذف ×</button></div><div class="grid"><label>المسمى الوظيفي<input data-field="title" maxlength="100" placeholder="مثال: مهندس ميكانيكي"></label><label>الشركة / الجهة<input data-field="place" maxlength="100" placeholder="اسم الشركة"></label><label class="full">الفترة<input data-field="period" maxlength="70" placeholder="٢٠٢٣ – الآن"></label><label class="full">أبرز المسؤوليات والإنجازات<textarea data-field="details" rows="2" maxlength="500" placeholder="اكتب أبرز إنجازاتك ومسؤولياتك."></textarea></label></div></div></template>
+<template id="education-template"><div class="entry"><div class="entry-top"><strong>مؤهل علمي</strong><button type="button" class="remove" aria-label="حذف المؤهل">حذف ×</button></div><div class="grid"><label>الدرجة / التخصص<input data-field="title" maxlength="100" placeholder="بكالوريوس الهندسة"></label><label>الجامعة / المؤسسة<input data-field="place" maxlength="100" placeholder="اسم الجامعة"></label><label class="full">الفترة / سنة التخرج<input data-field="period" maxlength="70" placeholder="٢٠٢٦"></label><label class="full">تفاصيل إضافية (اختياري)<textarea data-field="details" rows="2" maxlength="300" placeholder="التخصص، التقدير أو إنجاز ذو صلة."></textarea></label></div></div></template>
+</body>
+</html>
